@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T11:45:34.150128",
+    "project_folder": "C:\\Users\\mirek\\Modik_2025_11_16",
+    "project_folder_hash": "76439614a595693fb47809c5751e81bec2a97993faabffc295f3ca129904baa9",
+    "python_executable": "C:\\Users\\mirek\\Modik_2025_11_16\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "37.188.139.244",
+    "local_ip": "10.232.54.125",
+    "unique_token": "28b4ce5bd6a5007c539daf8448bbb706772aa44051ecc6338d9dd4c0aa65923b",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+    }
+}
